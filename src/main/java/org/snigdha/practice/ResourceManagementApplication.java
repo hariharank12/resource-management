@@ -10,6 +10,7 @@ public class ResourceManagementApplication {
 
         SpringApplication.run(ResourceManagementApplication.class, args);
         System.out.println("Alamelu Kumar & Annapoorani Venkatasubramanian");
+        System.out.println("Srinivasan Ramani & Hariharan Ananthakrishnan");
     }
 
 }
